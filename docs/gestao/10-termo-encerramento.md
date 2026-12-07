@@ -32,11 +32,12 @@ Justificativa: Todos os 38 requisitos funcionais essenciais foram entregues e va
 
 6. PENDÊNCIAS E RECOMENDAÇÕES
 - Realizar testes formais de usabilidade com docentes da rede pública de ensino em trabalhos futuros.
-- Expandir as integrações para outros Ambientes Virtuais de Aprendizagem (ex.: Moodle, Canvas).
+- Expandir as integrações para outros Ambientes Virtuais de Aprendizagem (ex.: SUAP).
 - Manter a atualização periódica das dependências registradas no Dockerfile e `requirements.txt`.
 
 7. ACEITE
    (X) Aceito sem ressalvas   (  ) Aceito com ressalvas   (  ) Não aceito
-   Ressalvas: Nenhuma.
-
+   <br>
+   Ressalvas:
+   <br>
    Patrocinador: Prof. Herbert Rausch Fernandes   Data: 04/12/2026

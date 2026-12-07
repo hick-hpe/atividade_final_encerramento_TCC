@@ -18,12 +18,12 @@ A plataforma permite cadastrar disciplinas, calendários acadêmicos, tarefas e 
 
 ## 🚀 Principais Funcionalidades
 
-- 🔑 **Autenticação & Perfil Docente:** Login convencional e via **Google OAuth 2.0**, recuperação assíncrona de senha e gestão de perfil.
-- 📅 **Calendário Acadêmico & Períodos Letivos:** Estruturação de calendários escolares, com cadastro de recessos, feriados e datas comemorativas.
-- 📚 **Disciplinas & Distribuição Automática:** Cadastro de disciplinas e geração automática do cronograma de aulas de acordo com a carga horária e o calendário.
-- 📝 **Planos de Aula & Ementas:** Criação, edição e vinculação de objetivos pedagógicos a datas específicas.
-- 📌 **Tarefas & Avaliações:** Acompanhamento de pendências e datas de provas/trabalhos.
-- 🔄 **Integração Google Classroom:** Sincronização e publicação de planos de aula via API externa com tratamento de resiliência e retentativa exponencial (*exponential backoff*).
+- **Autenticação & Perfil Docente:** Login convencional e via **Google OAuth 2.0**, recuperação assíncrona de senha e gestão de perfil.
+- **Calendário Acadêmico & Períodos Letivos:** Estruturação de calendários escolares, com cadastro de recessos, feriados e datas comemorativas.
+- **Disciplinas & Distribuição Automática:** Cadastro de disciplinas e geração automática do cronograma de aulas de acordo com a carga horária e o calendário.
+-**Planos de Aula & Ementas:** Criação, edição e vinculação de objetivos pedagógicos a datas específicas.
+-**Tarefas & Avaliações:** Acompanhamento de pendências e datas de provas/trabalhos.
+-**Integração Google Classroom:** Sincronização e publicação de planos de aula via API externa com tratamento de resiliência e retentativa exponencial (*exponential backoff*).
 
 ---
 
